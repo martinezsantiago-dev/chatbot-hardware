@@ -1,0 +1,68 @@
+
+------------------------------------------------------------
+
+
+
+------------------------------------------------------------
+[2026-05-01 15:54:31] Chatbot: Chatbot iniciado. Escribe 'salir' para terminar.
+[2026-05-01 15:54:31] Chatbot: Hola, soy tu asistente especializado en hardware. ​🥸​ 👋​ Podés preguntarme cosas como '¿Qué es una GPU integrada?' o '¿Qué es un NVMe?'
+
+------------------------------------------------------------
+[2026-05-01 15:54:34] Chatbot: Chatbot iniciado. Escribe 'salir' para terminar.
+[2026-05-01 15:54:34] Chatbot: Hola, soy tu asistente especializado en hardware. ​🥸​ 👋​ Podés preguntarme cosas como '¿Qué es una GPU integrada?' o '¿Qué es un NVMe?'
+[2026-05-01 15:54:35] Tú: Hola
+[2026-05-01 15:54:35] Chatbot: Coincidencia global con 'hola' (similitud: 100%)
+[2026-05-01 15:54:35] Chatbot: ¡Hola! Me alegra que me saludes. ¿Querés saber sobre hardware? Por ejemplo, '¿Qué es una tarjeta gráfica dedicada?' o '¿Cómo funciona la memoria RAM?'.
+[2026-05-01 15:54:35] Chatbot: Si tenes otra consulta, no dudes en escribirla a continuación 😄. 
+[2026-05-01 15:54:43] Tú: Cómo estas?
+[2026-05-01 15:54:43] Chatbot: Coincidencia global con 'cómo estas?' (similitud: 96%)
+[2026-05-01 15:54:43] Chatbot: Estoy bien, gracias por preguntar.
+[2026-05-01 15:54:43] Chatbot: Si tenes otra consulta, no dudes en escribirla a continuación 😄. 
+[2026-05-01 15:54:55] Tú: Qué es una GPU?
+[2026-05-01 15:54:55] Chatbot: Se encontraron varias posibles respuestas.
+[2026-05-01 15:54:55] Chatbot: 1. ¿Qué es la GPU? (similitud: 84%)
+[2026-05-01 15:54:55] Chatbot: 2. ¿Qué es un chip GPU? (similitud: 78%)
+[2026-05-01 15:54:55] Chatbot: 3. ¿Qué es una GPU integrada? (similitud: 77%)
+[2026-05-01 15:54:55] Chatbot: 4. ¿Qué es un ventilador para GPU? (similitud: 71%)
+[2026-05-01 15:54:55] Chatbot: 5. ¿Qué es la GPU dedicada? (similitud: 70%)
+[2026-05-01 15:54:55] Chatbot: Pulsa 'F' para salir o escribe el número de la opción
+[2026-05-01 15:54:58] Tú: 1
+[2026-05-01 15:54:58] Chatbot: Unidad de procesamiento gráfico responsable de renderizar imágenes y videos.
+[2026-05-01 15:54:58] Chatbot: Si tenes otra consulta, no dudes en escribirla a continuación 😄. 
+[2026-05-01 15:55:57] Tú: ¿Cómo afecta la latencia de la memoria RAM al rendimiento en aplicaciones multihilo?
+[2026-05-01 15:55:57] Chatbot: Se encontraron varias posibles respuestas.
+[2026-05-01 15:55:57] Chatbot: 1. ¿Cómo afecta el tipo de RAM en el rendimiento de una PC? (similitud: 69%)
+[2026-05-01 15:55:57] Chatbot: 2. ¿Cómo afecta el número de núcleos al rendimiento del procesador? (similitud: 61%)
+[2026-05-01 15:55:57] Chatbot: 3. ¿Qué es la latencia de la memoria RAM? (similitud: 61%)
+[2026-05-01 15:55:57] Chatbot: 4. ¿Qué es la latencia en la RAM y cuánto importa? (similitud: 55%)
+[2026-05-01 15:55:57] Chatbot: 5. ¿Qué es la latencia CAS en memoria RAM? (similitud: 53%)
+[2026-05-01 15:55:57] Chatbot: Pulsa 'F' para salir o escribe el número de la opción
+[2026-05-01 15:56:02] Tú: F
+[2026-05-01 15:56:02] Chatbot: ¿Deseas realizar otra consulta? Puedes intentar con temas como '¿Qué es una GPU?' o '¿Cuál es la función de la RAM?'.
+[2026-05-01 15:56:02] Chatbot: Si tenes otra consulta, no dudes en escribirla a continuación 😄. 
+[2026-05-01 15:56:24] Tú: Si un caracol corre a la velocidad de la luz dentro de una caja cerrada, ¿se puede escuchar el sonido que produce?
+ ERROR [2026-05-01 15:56:24] Chatbot: [ Lo siento, no entiendo esa pregunta. 😥 ERROR: El usuario ingreso una pregunta que no esta en la base de datos ]  
+[2026-05-01 15:56:28] Chatbot: ¿Deseas agregar esa pregunta? (si/no)
+[2026-05-01 15:56:28] Tú: no
+[2026-05-01 15:56:28] Chatbot: Está bien, no he aprendido nada nuevo ​😑​.
+[2026-05-01 15:56:28] Chatbot: Si tenes otra consulta, no dudes en escribirla a continuación 😄. 
+[2026-05-01 15:56:34] Tú: salir
+[2026-05-01 15:56:34] Chatbot: ¡Hasta luego!
+[2026-05-01 15:56:34] Chatbot: Chatbot finalizado.
+
+--- Estadísticas de preguntas realizadas ---
+'hola' se preguntó 1 vez/veces
+'cómo estas?' se preguntó 1 vez/veces
+'qué es una gpu?' se preguntó 1 vez/veces
+'¿cómo afecta la latencia de la memoria ram al rendimiento en aplicaciones multihilo?' se preguntó 1 vez/veces
+'si un caracol corre a la velocidad de la luz dentro de una caja cerrada, ¿se puede escuchar el sonido que produce?' se preguntó 1 vez/veces
+
+------------------------------------------------------------
+
+------------------------------------------------------------
+[2026-05-01 16:00:55] Chatbot: Chatbot iniciado. Escribe 'salir' para terminar.
+[2026-05-01 16:00:55] Chatbot: Hola, soy tu asistente especializado en hardware. ​🥸​ 👋​ Podés preguntarme cosas como '¿Qué es una GPU integrada?' o '¿Qué es un NVMe?'
+
+------------------------------------------------------------
+[2026-05-01 16:01:03] Chatbot: Chatbot iniciado. Escribe 'salir' para terminar.
+[2026-05-01 16:01:03] Chatbot: Hola, soy tu asistente especializado en hardware. ​🥸​ 👋​ Podés preguntarme cosas como '¿Qué es una GPU integrada?' o '¿Qué es un NVMe?'

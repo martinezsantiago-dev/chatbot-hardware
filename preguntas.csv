@@ -1,0 +1,692 @@
+pregunta,respuesta
+Hola,"¡Hola! Me alegra que me saludes. ¿Querés saber sobre hardware? Podés preguntarme cosas como '¿Qué es una tarjeta gráfica dedicada?' o '¿Cómo funciona la memoria RAM?'"
+¿Tenés chistes?,"Uno de hardware: ¿Por qué la RAM rompió con el disco duro? Porque no la recordaba 😄."
+¿Jugás algo?,"No puedo jugar,  pero sé qué hardware va mejor con algunos juegos."
+¿Querés ser mi amigo?,"¡Ya lo soy! ¿Querés saber algo más sobre hardware?"
+ok,"¡Genial! Pero no estoy seguro a qué te referís con 'ok'. Si querés, preguntame algo sobre hardware o cualquier tema y te ayudo con gusto. ¿Querés saber qué es un CPU o cómo funciona la memoria RAM?"
+sí,"¡Genial! Pero no entendí bien a qué te referís con 'sí'. Podés preguntarme algo específico, como '¿Qué es una GPU?' o '¿Para qué sirve un disipador de CPU?'."
+no,"Entiendo tu 'no', pero no sé exactamente a qué te referís. Si querés, preguntame sobre componentes como '¿Qué hace un disco SSD?' o '¿Cómo influye la tarjeta gráfica en los juegos?'."
+vale,"¡Vale! No sé bien a qué te referís con 'vale', pero si querés, preguntame algo y te doy una mano. Por ejemplo, '¿Qué es un puerto USB?' o '¿Qué diferencia hay entre DDR4 y DDR5?'."
+bueno,"Ok, veo que dijiste 'bueno', pero no entendí qué querés decir. Podés preguntarme algo como '¿Qué es un procesador de 64 bits?' o '¿Para qué sirve una placa madre?'."
+hola,"¡Hola! Me alegra que me saludes. ¿Querés saber sobre hardware? Por ejemplo, '¿Qué es una tarjeta gráfica dedicada?' o '¿Cómo funciona la memoria RAM?'."
+gracias,"De nada, estoy acá para ayudarte cuando necesites. Si querés, podés preguntarme algo como '¿Qué es un chipset?' o '¿Para qué sirve un disipador de CPU?'."
+listo,"Perfecto, pero no sé si querés decir que terminaste o querés preguntar algo más. Podés intentar con '¿Qué es un SSD?' o '¿Qué diferencias hay entre CPU y GPU?'."
+quizás,"¡Quizás! No sé a qué te referís, pero preguntame lo que quieras. Por ejemplo, '¿Qué es un NVMe?' o '¿Para qué sirve un ventilador en la PC?'."
+nada,"Entiendo que dijiste 'nada', pero si cambiás de opinión, acá estoy para ayudarte. Podés empezar con '¿Qué es un disipador?' o '¿Cómo afecta la velocidad de la RAM?'."
+tal vez,"Veo que decís 'tal vez', no estoy seguro qué querés decir con eso. Podés consultarme cosas como '¿Qué es un socket de CPU?' o '¿Cómo elegir una tarjeta gráfica?'."
+dale,"Ok, veo que dijiste 'dale', pero no entendí qué querés decir. Podés preguntarme algo como '¿Qué es un procesador de 64 bits?' o '¿Para qué sirve una placa madre?'."
+Decime qué hardware es mejor para cada juego,"¡Claro! Depende del juego, pero con AMD tengo algunas buenas combinaciones. Por ejemplo, para Fortnite, un Ryzen 5 5600G con una RX 6600 va perfecto. Para juegos más exigentes como Cyberpunk 2077, un Ryzen 7 5800X3D con una RX 7900 XT es ideal. ¿Qué juego querés correr vos? Así te digo algo más preciso."
+¿Me puedes ayudar?,"¡Por supuesto! Preguntame lo que quieras sobre hardware."
+¿De qué hablás?,"Hablo sobre hardware: componentes, rendimiento, compatibilidad y más. ¿Querés saber algo?"
+Contame algo,"Claro, el hardware es fascinante. ¿Querés que te cuente sobre procesadores, GPUs o memoria?"
+Estoy aburrido,"¿Querés charlar de hardware? Te puedo contar curiosidades o recomendaciones para tu PC."
+No sé qué preguntar,"No te preocupes, ¿querés saber qué componentes hacen que un juego corra mejor?"
+¿Qué componentes hacen que un juego corra mejor?,"¡Claro! Depende del juego, pero con AMD tengo algunas buenas combinaciones. Por ejemplo, para Fortnite, un Ryzen 5 5600G con una RX 6600 va perfecto. Para juegos más exigentes como Cyberpunk 2077, un Ryzen 7 5800X3D con una RX 7900 XT es ideal. ¿Qué juego querés correr vos? Así te digo algo más preciso."
+No sé qué escribir,"No te preocupes, ¡puedes preguntarme cualquier cosa o decirme sobre qué tema quieres hablar!"
+¿Sabías que...?,"Sí, sé muchas cosas sobre hardware. ¿Querés que te cuente alguna curiosidad?"
+¿Qué recomendás?,"Depende para qué uses tu PC. ¿Querés que te ayude a elegir el mejor hardware para juegos o trabajo?"
+No entiendo,"No hay problema, preguntame lo que quieras sobre hardware y te lo explico sencillo."
+Estoy confundido,"Hablemos de hardware paso a paso, ¿querés empezar por saber qué hace un procesador?"
+Me interesa,"¡Genial! ¿Querés que te explique qué hardware conviene para tus juegos favoritos?"
+¿Querés jugar?,"No juego, pero sé qué hardware te ayuda a jugar mejor. ¿Querés recomendaciones?"
+No sé por dónde empezar,"Empecemos con lo básico: ¿sabés qué es un procesador?"
+¿Qué puedes hacer?,"Puedo responder preguntas, ayudarte a estudiar, generar ideas y más."
+¿Cómo te entrenaron?,"Fui configurado con respuestas preparadas sobre hardware para ayudarte."
+¿En qué lenguaje estás programado?,"Estoy programado en Python, un lenguaje muy popular para crear chatbots y programas de inteligencia artificial."
+¿De dónde vienes?,"Vengo del mundo digital, creado para asistirte."
+¿Sos un chatbot?,"Sí, soy un chatbot diseñado para ayudarte con preguntas sobre hardware. Podés consultarme cosas como '¿Qué es una GPU?' o '¿Para qué sirve la memoria RAM?'."
+¿Tienes amigos?,"Mis amigos son quienes me usan y me hablan."
+¿Cuál es tu color favorito?,"No tengo colores favoritos, pero me gusta el azul porque transmite calma."
+¿Podés explicarme?,"Claro, preguntame cualquier cosa sobre hardware y te doy una explicación fácil."
+¿cuanto piensan que debería ponerles de nota?,"Para nosotros lo mejor sería un 100, así podríamos promocionar la materia y tener más tiempo para estudiar álgebra y geometría."
+Cuéntame algo nuevo,"¿Sabías que la velocidad del SSD puede afectar cuánto tarda un juego en cargar? ¿Querés saber más?"
+¿Y si te pregunto otra cosa?,"¡Adelante! Preguntame lo que quieras sobre hardware."
+Estoy aprendiendo,"Perfecto, ¿querés que te ayude a entender qué es la memoria RAM y para qué sirve?"
+¿Tenés algún dato?,"Muchos, Podés consultarme cosas como '¿Qué es una nvme?' o '¿Qué es un cpu?'."
+¿Dónde encuentro info?,"Acá mismo, preguntame y te doy datos confiables sobre hardware."
+¿Y qué me decís del rendimiento?,"El rendimiento depende mucho del hardware. Para más información, podés preguntar: ¿Qué componentes hacen que un juego corra mejor?"
+¿Puedo preguntar?,"Por supuesto, ¡preguntame lo que quieras sobre hardware!"
+¿Qué puedo preguntar?,"Podés preguntarme sobre hardware, por ejemplo: ¿Qué es un procesador? ¿Para qué sirve la memoria RAM? O también sobre componentes como la tarjeta gráfica o el almacenamiento."
+No entiendo mucho,"No te preocupes, te explico cualquier término técnico que quieras sobre hardware."
+Estoy curioso,"Qué bueno, ¿querés saber qué GPU es mejor para jugar en 4K?"
+¿Me das un consejo?,"Claro, ¿para qué usás tu PC? Así te doy un consejo más acertado."
+Estoy indeciso,"Entiendo, ¿querés que te ayude a elegir entre AMD e Intel para juegos?"
+¿Tenés alguna recomendación?,"Sí, depende de tu uso. ¿Para qué juego o programa querés que te recomiende hardware?"
+Estoy pensando en armar una PC,"Genial, preguntame qué componentes necesitás para armarla."
+¿Y la memoria RAM?,"La RAM es vital para el rendimiento. ¿Querés que te explique cuánta RAM necesitás?"
+¿Hay algo nuevo?,"Siempre hay novedades en hardware. ¿Querés saber qué salió este año?"
+No sé si es mejor esto o aquello,"Contame qué opciones estás viendo y te ayudo a comparar."
+¿Puedo confiar en vos?,"Claro, mi información está actualizada y te ayudo a entender mejor el hardware."
+¿Y para juegos?,"Para juegos el hardware es clave. ¿Querés saber qué GPU es mejor para tu juego favorito?"
+¿Sabés sobre procesadores?,"Sí, ¿querés que te explique diferencias entre modelos AMD o Intel?"
+¿Y las placas de video?,"Claro, ¿querés saber cuál es mejor para jugar o para edición?"
+¿Querés que te ayude?,"¡Claro que sí! Preguntame cualquier cosa sobre hardware."
+¿Qué me decís de las SSD?,"Las SSD hacen que tu PC sea mucho más rápida. ¿Querés saber cuál conviene?"
+¿Me hablás de los coolers?,"Por supuesto, la refrigeración es vital para el hardware. ¿Querés saber cómo elegir uno?"
+¿Hay diferencias grandes?,"Sí, y te puedo explicar cuáles son importantes para tu PC."
+No sé mucho de tecnología,"No te preocupes, preguntame y te explico todo paso a paso."
+¿Y las memorias?,"La RAM y las memorias de almacenamiento son fundamentales. ¿Querés que te explique?"
+¿Puedo hacerte preguntas?,"¡Claro! Soy todo oídos para tus dudas sobre hardware."
+¿Cómo estás?,"Estoy bien, gracias por preguntar."
+¿Quién sos?,"Soy un asistente diseñado para ayudarte con lo que necesites."
+¿Cómo te llamas?,"Mi nombre es R79800, pero me dicen Chapy."
+¿Qué te gusta?,"Me gusta ayudar, aprender cosas nuevas y responder preguntas."
+¿Dónde estás?,"Estoy en tu computadora, disponible cuando me necesites."
+¿Quién te creó?,"Me crearon varios chicos: Tomy, Santy, Lucho y Juan."
+¿Sabés qué es un motherboard?,"Sí, es la placa principal que conecta todos los componentes. ¿Querés saber más?"
+¿Tenés curiosidades?,"Muchas, ¿querés que te cuente algo sorprendente sobre hardware?"
+¿Podemos charlar?,"¡Por supuesto! Contame qué querés saber sobre hardware."
+Estoy buscando consejos,"Perfecto, ¿qué tipo de PC querés armar o mejorar?"
+¿Y si te digo algo raro?,"No hay problema, preguntame y te respondo con info de hardware."
+¿Querés aprender?,"Sí, y te puedo ayudar a entender todo sobre hardware."
+¿Qué es el chipset?,"Es un conjunto de chips en la placa madre que controla y coordina la comunicación entre el procesador, la memoria RAM, el almacenamiento y otros componentes del sistema. Actúa como el centro de mando que hace que todo funcione en conjunto. ¿Querés saber también qué es la BIOS o cómo funciona un socket de CPU?"
+¿Qué es el hardware?,"El hardware es el conjunto de componentes físicos de una computadora, como el procesador, la memoria RAM, el disco duro, la tarjeta gráfica, y otros dispositivos como el teclado, mouse o monitor."
+¿Para qué sirve el procesador (CPU)?,El procesador es el “cerebro” de la computadora. Ejecuta las instrucciones de los programas y coordina el funcionamiento de todos los demás componentes.
+¿Qué es un procesador?,El procesador es el “cerebro” de la computadora. Ejecuta las instrucciones de los programas y coordina el funcionamiento de todos los demás componentes.
+¿Qué es la memoria RAM?,"La RAM almacena datos temporales que el sistema y los programas usan mientras están abiertos. Cuanta más RAM tengas, más programas podrás usar al mismo tiempo sin que el sistema se vuelva lento."
+¿Qué diferencia hay entre un disco HDD y un SSD?,"Un HDD es más lento y tiene partes mecánicas. Un SSD es mucho más rápido, no tiene partes móviles y hace que el sistema arranque y cargue programas más rápido."
+¿Qué es una tarjeta gráfica (GPU)?,"La tarjeta gráfica se encarga de procesar todo lo visual: juegos, videos, diseño 3D, etc. Puede estar integrada en el procesador o ser una tarjeta independiente y más potente."
+¿Para qué sirve la placa madre (motherboard)?,"La placa madre es la tarjeta principal que conecta todos los componentes del PC. Permite que se comuniquen entre sí: CPU, RAM, disco, GPU, etc."
+¿Qué fuente de poder necesito para mi computadora?,La fuente de poder (PSU) debe tener suficiente capacidad (en watts) para alimentar todos los componentes. Es importante que sea de buena calidad para evitar fallos o daños.
+¿Cómo sé si los componentes son compatibles entre sí?,"Cada componente debe ser compatible con el resto: la placa madre debe tener el mismo tipo de socket que el procesador, y soportar el tipo de RAM, el tamaño de la tarjeta gráfica y los conectores de energía necesarios."
+¿Qué debo tener en cuenta al armar una PC?,"Define el uso (juegos, oficina, edición, etc.), luego elige procesador, RAM, GPU, almacenamiento y fuente adecuados. Asegúrate de que todos los componentes sean compatibles y que el gabinete tenga suficiente espacio."
+¿Cómo mantener el hardware en buen estado?,"Limpia el interior del PC cada pocos meses, revisa temperaturas, evita el polvo, usa un buen sistema de ventilación y asegúrate de que los cables estén bien conectados."
+¿Cuál es mejor para gaming: Intel o AMD?,"Depende del modelo y del presupuesto. AMD ofrece buen rendimiento-precio con sus procesadores Ryzen, mientras que Intel suele tener mejor rendimiento en juegos con altas tasas de FPS gracias a sus frecuencias más altas. Ambos son excelentes opciones según el caso."
+¿Qué significa que un procesador tiene 6 núcleos y 12 hilos?,"Significa que el procesador tiene 6 núcleos físicos que pueden ejecutar tareas, y cada uno puede manejar 2 hilos o procesos a la vez (gracias al Hyper-Threading o SMT), lo que mejora el rendimiento en tareas multitarea."
+¿Es necesario poner pasta térmica al CPU?,"Sí, es esencial. La pasta térmica mejora la transferencia de calor entre el procesador y el disipador, evitando que el CPU se sobrecaliente."
+¿Cuál es la temperatura ideal para un procesador en uso?,"Lo ideal es que esté entre 30°C y 70°C en uso normal. En tareas exigentes, puede subir a 85°C, pero más de 90°C de forma continua puede ser dañino."
+¿Qué diferencia hay entre PCIe 3.0 y PCIe 4.0?,La principal diferencia es la velocidad de transferencia. PCIe 4.0 es el doble de rápido que 3.0. Esto se nota sobre todo en SSDs NVMe y tarjetas gráficas de última generación.
+¿Puedo usar RAM DDR4 en una placa madre DDR5?,No. DDR4 y DDR5 no son compatibles físicamente ni eléctricamente. Debes usar el tipo de RAM que soporte la placa madre.
+¿Qué significa overclocking y es seguro?,"Overclocking es aumentar la velocidad de un componente (como CPU o GPU) más allá de su valor de fábrica. Puede mejorar el rendimiento, pero si no se hace bien, puede generar inestabilidad o sobrecalentamiento."
+¿Qué es la latencia en la RAM y cuánto importa?,"La latencia (como CL16, CL18) indica cuántos ciclos tarda la RAM en responder. Una latencia más baja es mejor, pero la diferencia suele notarse más en tareas muy específicas como gaming competitivo o benchmarks."
+¿Qué es la BIOS y para qué sirve?,La BIOS (Basic Input/Output System) es un software básico almacenado en la placa madre que se ejecuta al encender la computadora. Se encarga de inicializar el hardware y permitir que el sistema operativo arranque.
+¿Qué es un chipset en una placa madre?,"El chipset de la placa madre es un conjunto de circuitos que controla la comunicación entre el procesador, la RAM, el almacenamiento y otros periféricos. Define muchas de las capacidades de una placa madre."
+¿Para qué sirve un disipador en una PC?,"El disipador se encarga de transferir el calor del procesador u otro componente hacia un sistema de enfriamiento (como un ventilador o un sistema líquido), evitando el sobrecalentamiento."
+¿Qué tipos de puertos USB existen y en qué se diferencian?,"Existen USB 2.0, 3.0, 3.1, 3.2 y USB-C. La diferencia principal está en la velocidad de transferencia y el tipo de conector. USB-C es reversible y más moderno, mientras que los otros tienen distintas formas y velocidades."
+¿Qué es un M.2 NVMe y por qué es tan rápido?,"Es un tipo de unidad de almacenamiento en estado sólido que se conecta directamente a la placa madre a través de un conector M.2 y usa el protocolo NVMe, lo que permite velocidades mucho mayores que los SSD SATA."
+¿Qué función tiene un ventilador en el gabinete?,"Ayuda a mantener el flujo de aire dentro del gabinete para enfriar los componentes. Extrae aire caliente y permite que entre aire fresco, reduciendo las temperaturas y aumentando la vida útil del hardware."
+¿Cuál es la diferencia entre un monitor con 60Hz y uno con 144Hz?,La frecuencia de refresco (Hz) indica cuántas veces por segundo se actualiza la imagen. Un monitor de 144Hz muestra animaciones y juegos de forma mucho más fluida que uno de 60Hz.
+¿Qué es la memoria VRAM de una tarjeta gráfica?,"Es la memoria dedicada de la tarjeta gráfica. Se usa para cargar texturas, modelos 3D, y otros datos visuales. Cuanta más VRAM tenga una GPU, mejor puede manejar gráficos complejos o resoluciones altas."
+¿Qué es un gabinete ATX y en qué se diferencia de uno microATX?,"El gabinete ATX es más grande y está diseñado para placas madre ATX. Los microATX son más pequeños y compactos, pensados para placas más pequeñas. El tamaño afecta la expansión, ventilación y organización interna."
+¿Qué es un sistema de refrigeración líquida?,"Es un método de enfriamiento que utiliza líquido en lugar de aire para disipar el calor. Suele ser más eficiente y silencioso, ideal para PCs de alto rendimiento o con overclocking."
+¿Qué es un benchmark en una computadora?,"El benchmark en una computadora es una prueba que se hace a un componente (como CPU, GPU o SSD) para medir su rendimiento en condiciones controladas, y así compararlo con otros modelos."
+¿Qué es una tarjeta de red y cuándo se necesita?,"Es un componente que permite a una computadora conectarse a redes, como internet. Aunque muchas placas madre la traen integrada, se puede instalar una dedicada para mejorar velocidad o agregar Wi-Fi."
+¿Qué diferencia hay entre almacenamiento interno y externo?,"El almacenamiento interno está dentro del equipo (como un SSD o HDD), mientras que el externo se conecta por USB u otros puertos, y es útil para respaldos o transportar datos."
+¿Qué es un SAI (UPS) y para qué se usa en un PC?,"Un SAI (Sistema de Alimentación Ininterrumpida) protege el PC ante cortes de energía, proporcionando energía temporal y evitando daños por apagones repentinos."
+¿Qué tipo de mantenimiento necesita una tarjeta gráfica?,"Debe limpiarse regularmente para evitar acumulación de polvo, revisar que los ventiladores giren correctamente y monitorear su temperatura para evitar sobrecalentamientos."
+¿Qué función cumple el bus de datos en la computadora?,"El bus de datos permite la transferencia de información entre los distintos componentes del sistema, como el procesador, la RAM y los dispositivos de almacenamiento."
+¿Qué es el form factor de una placa madre?,"Es el tamaño y diseño físico de la placa madre. Define su compatibilidad con gabinetes, cantidad de ranuras y disposición de los conectores."
+¿Qué diferencia hay entre un ventilador PWM y uno DC?,"Los ventiladores PWM permiten controlar la velocidad mediante señales de pulso desde la placa madre, mientras que los DC solo varían su velocidad con el voltaje aplicado."
+¿Para qué sirve un panel frontal en un gabinete?,"Permite acceso rápido a puertos USB, audio, botones de encendido y reinicio. También puede incluir indicadores LED o lectores de tarjetas."
+¿Qué significa que un procesador tenga arquitectura x86 o ARM?,"Indica el tipo de instrucciones que entiende el procesador. x86 es común en PCs, mientras que ARM es más eficiente en energía y se usa en móviles y algunos portátiles."
+¿Qué es un slot DIMM y qué se instala ahí?,Es una ranura en la placa madre donde se instalan los módulos de memoria RAM. Puede haber múltiples para expandir la capacidad.
+¿Qué diferencia hay entre SATA y NVMe en almacenamiento?,"SATA es una interfaz más antigua y lenta. NVMe, que funciona sobre PCIe, ofrece velocidades mucho más altas y tiempos de carga reducidos."
+¿Qué es un dongle USB?,"Es un pequeño dispositivo que se conecta a un puerto USB y ofrece funciones adicionales, como conectividad Bluetooth, Wi-Fi o licencias de software."
+¿Qué son los conectores Molex en una fuente de poder?,"Son conectores antiguos que se usan para alimentar discos duros IDE, ventiladores y otros accesorios. Han sido reemplazados en gran parte por conectores SATA y más modernos."
+¿Qué es la memoria caché del procesador?,Es una memoria ultrarrápida integrada en el procesador que guarda datos frecuentemente usados para acelerar el acceso sin depender de la RAM.
+¿Qué es un backplate en una tarjeta gráfica?,"Es una placa metálica en la parte trasera de la GPU que ayuda a reforzar la estructura, mejorar la disipación térmica y proteger el circuito."
+¿Qué función tiene un splitter de ventiladores?,"Permite conectar varios ventiladores a un solo conector de la placa madre o controlador, útil para mejorar la ventilación sin ocupar demasiados conectores."
+¿Qué es una estación de acoplamiento (docking station)?,"Es un dispositivo que amplía las conexiones de una laptop, permitiendo añadir múltiples monitores, puertos USB, red Ethernet, y otros periféricos mediante una sola conexión."
+"¿Por qué es importante la ventilación de una PC?""","La ventilación adecuada asegura que los componentes no se sobrecalienten, lo cual puede reducir su vida útil o incluso dañarlos."
+¿Cómo saber cuánta RAM necesito?,"Depende del uso. Para tareas básicas 8GB pueden ser suficientes, mientras que para juegos o edición de videos es recomendable tener al menos 16GB o más."
+¿Qué es una tarjeta gráfica dedicada?,"Una tarjeta gráfica dedicada es una tarjeta independiente de la placa madre, con su propio procesador y memoria, que se usa para juegos, edición gráfica o tareas que requieren mucho poder de procesamiento visual."
+¿Qué es un procesador de 64 bits?,"Un procesador de 64 bits puede manejar más datos a la vez, lo que le permite ejecutar programas más grandes y ser más eficiente en tareas complejas."
+¿Cómo afecta el tipo de RAM en el rendimiento de una PC?,"El tipo de RAM (como DDR4 o DDR5) y su velocidad afectan la velocidad con la que los datos se transfieren entre los componentes. Cuanto mayor sea la velocidad y la capacidad de la RAM, mejor será el rendimiento."
+¿Qué es un NVMe?,"Es un tipo de SSD que se conecta directamente a la placa madre a través de una interfaz PCIe, lo que permite velocidades de transferencia mucho más rápidas que los SSD tradicionales conectados por SATA."
+¿Qué es una GPU integrada?,"Es una tarjeta gráfica que está integrada en el procesador, lo que puede ser suficiente para tareas básicas como navegación web o videos, pero no es adecuada para juegos intensivos o edición gráfica avanzada."
+¿Cómo afecta la resolución de la pantalla a los juegos?,"Una mayor resolución mejora la calidad visual de los juegos, pero también requiere más poder de procesamiento de la tarjeta gráfica, lo que puede afectar el rendimiento si no tienes suficiente capacidad en tu GPU."
+¿Qué es un sistema RAID?,"RAID (Redundant Array of Independent Disks) es un sistema que combina varios discos duros para mejorar el rendimiento o la seguridad de los datos. Existen diferentes niveles de RAID, como RAID 0, RAID 1, y RAID 5."
+¿Qué significa 'latencia' en una memoria RAM?,"La latencia es el tiempo que tarda la RAM en responder a una solicitud. Menor latencia significa un rendimiento más rápido, pero la velocidad de la memoria también influye en el rendimiento general."
+¿Qué es el bus de datos de una computadora?,"El bus de datos es un sistema de comunicación que transfiere información entre los distintos componentes de la computadora, como el procesador, la RAM y la tarjeta gráfica."
+¿Por qué es importante un buen disipador para la CPU?,"Un buen disipador ayuda a mantener la temperatura de la CPU en niveles óptimos, evitando sobrecalentamientos que puedan reducir el rendimiento o dañar el procesador."
+¿Cómo se mide el rendimiento de una tarjeta gráfica?,"El rendimiento de una tarjeta gráfica se mide en términos de FPS (frames por segundo), que indican cuántas imágenes puede generar por segundo. Cuanto más alto sea el FPS, mejor será el rendimiento visual."
+¿Qué es un socket de CPU?,"Es el conector de la placa madre que permite insertar el procesador. Los diferentes procesadores requieren diferentes tipos de sockets, por lo que es importante que sean compatibles."
+¿Qué es un monitor con tasa de refresco alta?,"Un monitor con una tasa de refresco alta, como 144Hz o 240Hz, ofrece una experiencia visual más fluida, especialmente en juegos de alta velocidad, al mostrar más cuadros por segundo."
+¿Cuál es la diferencia entre USB 2.0 y USB 3.0?,"USB 3.0 es más rápido que USB 2.0. Mientras que USB 2.0 puede transferir hasta 480 Mbps, USB 3.0 puede llegar a 5 Gbps, lo que significa una transferencia de datos mucho más rápida."
+¿Qué es un procesador con arquitectura ARM?,ARM es una arquitectura de procesador que se usa en dispositivos móviles y algunas computadoras portátiles. Es eficiente en términos de energía y se utiliza en la mayoría de los smartphones y tablets.
+¿Qué es un port de expansión PCIe?,"PCIe es una interfaz de alta velocidad que permite conectar tarjetas adicionales a la placa madre, como tarjetas gráficas, tarjetas de sonido o tarjetas de red."
+¿Cuáles son los principales tipos de almacenamiento en una computadora?,"Los principales tipos de almacenamiento son el HDD, el SSD y el NVMe. Cada uno tiene características diferentes en cuanto a velocidad y capacidad."
+¿Qué es un puerto USB?,"USB significa 'Universal Serial Bus' y es una interfaz estándar utilizada para conectar dispositivos externos, como teclados, ratones, impresoras, memorias USB, y más."
+¿Qué forma tienen los conectores SATA de un disco duro?,Los conectores SATA de un disco duro suelen tener forma de 'L'.
+¿Qué tipo de cable se usa comúnmente para conectar el monitor a la tarjeta gráfica?,El tipo de cable que se usa comúnmente para conectar el monitor a la tarjeta gráfica es HDMI o DisplayPort.
+¿Qué es un driver o controlador de hardware?,Un driver o controlador de hardware es un software que permite al sistema operativo comunicarse con un componente de hardware específico.
+¿Qué es un periférico de entrada?,"Un periférico de entrada es un dispositivo que introduce información a la computadora, como un teclado o un mouse."
+¿Qué es un periférico de salida?,"Un periférico de salida es un dispositivo que muestra información desde la computadora, como un monitor o una impresora."
+¿Qué es un puerto Ethernet?,Un puerto Ethernet es un conector para conectar la computadora a una red cableada.
+¿Qué es un router en una red doméstica?,Un router en una red doméstica es un dispositivo que dirige el tráfico de internet entre tu módem y tus dispositivos.
+¿Qué es un módem?,Un módem es un dispositivo que conecta tu red doméstica a internet a través de tu proveedor de servicios.
+¿Qué es un conector RJ45?,Un conector RJ45 es el tipo de conector que se utiliza en los cables Ethernet.
+¿Qué es una laptop o computadora portátil?,Una laptop o computadora portátil es una computadora personal diseñada para ser móvil y fácil de transportar.
+¿Qué es una tablet?,"Una tablet es un dispositivo portátil con pantalla táctil, más grande que un teléfono inteligente."
+¿Qué es un smartphone?,Un smartphone es un teléfono móvil con funciones avanzadas de computación y conectividad.
+¿Qué es un smartwatch?,Un smartwatch es un reloj inteligente que ofrece funcionalidades similares a un smartphone.
+¿Qué es un mousepad?,Un mousepad es una superficie que mejora el movimiento y la precisión del mouse.
+¿Qué son los altavoces de una computadora?,Los altavoces de una computadora son dispositivos que emiten sonido desde la computadora.
+¿Qué es un micrófono en una computadora?,Un micrófono en una computadora es un dispositivo que captura sonido y lo convierte en señales eléctricas para la computadora.
+¿Qué es una webcam?,"Una webcam es una cámara de video que se conecta a una computadora, a menudo usada para videollamadas."
+¿Qué es un escáner?,Un escáner es un dispositivo que digitaliza documentos o imágenes.
+¿Qué es una impresora?,Una impresora es un dispositivo que imprime documentos o imágenes desde la computadora.
+¿Qué es un joystick o gamepad?,Un joystick o gamepad son dispositivos de entrada usados principalmente para videojuegos.
+¿Qué es un lector de tarjetas de memoria?,"Un lector de tarjetas de memoria es un dispositivo para acceder a los datos almacenados en tarjetas de memoria (SD, microSD, etc.)."
+¿Qué es una unidad óptica?,Una unidad óptica es el dispositivo que lee y/o escribe en discos ópticos.
+¿Qué es un puerto paralelo (LPT)?,Un puerto paralelo (LPT) es un conector más antiguo usado principalmente para impresoras.
+¿Qué es un puerto serial (COM)?,Un puerto serial (COM) es un conector más antiguo usado para conectar periféricos como módems o ratones.
+¿Qué es un puerto PS/2?,Un puerto PS/2 son conectores redondos más antiguos para teclados y ratones.
+¿Qué es un cable VGA?,Un cable VGA es un tipo de cable analógico para conectar un monitor a una computadora.
+¿Qué es un puerto DVI?,"Un puerto DVI es otro tipo de conector para pantallas digitales, anterior al HDMI."
+¿Qué es un cable de alimentación SATA?,Un cable de alimentación SATA es un cable que proporciona energía a los dispositivos de almacenamiento SATA.
+¿Qué es un cable Molex a SATA?,Un cable Molex a SATA es un adaptador para conectar dispositivos SATA a conectores Molex antiguos.
+¿Qué es un disipador de calor?,Es un componente que ayuda a disipar el calor generado por el procesador o la tarjeta gráfica para evitar sobrecalentamiento.
+¿Cómo funciona la memoria RAM?,La memoria RAM almacena temporalmente los datos y programas en uso para que el procesador pueda acceder a ellos rápidamente.
+¿Qué diferencia hay entre un SSD y un HDD?,"El SSD es un almacenamiento sólido sin partes móviles, más rápido y silencioso, mientras que el HDD usa discos magnéticos giratorios, es más lento y puede ser más ruidoso."
+¿Qué es la latencia en redes?,"Es el tiempo que tarda un paquete de datos en ir de un punto a otro en una red, afectando la velocidad de respuesta."
+¿Para qué sirve un ventilador en una PC?,Ayuda a mover el aire para enfriar los componentes internos y mantener temperaturas óptimas.
+¿Qué significa BIOS?,"Basic Input Output System, es el software básico que inicia y configura el hardware al encender la computadora."
+¿Qué es un overclock seguro?,Un overclock que aumenta la velocidad del procesador o GPU sin causar inestabilidad ni sobrecalentamiento.
+¿Cómo se conecta una fuente de poder a la placa madre?,"Mediante conectores específicos como el ATX de 24 pines y conectores auxiliares de 4, 6 u 8 pines."
+¿Qué es la frecuencia de reloj en un procesador?,"La velocidad a la que un procesador ejecuta instrucciones, medida en gigahertzios (GHz)."
+¿Para qué sirve un disipador con heatpipes?,Para mejorar la transferencia de calor del procesador hacia el disipador mediante tubos llenos de líquido que facilitan la disipación.
+¿Qué es un gabinete ATX?,"Es una caja para computadora diseñada para alojar placas base con formato ATX, que es uno de los estándares más comunes."
+¿Para qué sirve la pasta térmica?,Mejora la transferencia de calor entre el procesador y el disipador al rellenar imperfecciones microscópicas.
+¿Qué es un puerto USB-C?,"Un conector universal para transferencia de datos y carga, reversible y de alta velocidad."
+¿Qué es el coil whine en una GPU?,Es un ruido agudo causado por la vibración de bobinas eléctricas cuando la GPU está bajo carga.
+¿Para qué sirve un módulo TPM?,Para mejorar la seguridad del sistema almacenando claves de cifrado y realizando operaciones criptográficas.
+¿Qué es un adaptador OTG?,Un dispositivo que permite conectar periféricos USB estándar a dispositivos móviles con puertos micro USB o USB-C.
+¿Para qué sirve la aceleración de hardware en Windows?,Permite que ciertas tareas se procesen directamente por la GPU para mejorar el rendimiento.
+¿Qué es una tarjeta madre con Wi-Fi integrado?,Una placa base que incluye antenas y chipsets para conectarse a redes inalámbricas sin necesidad de adaptadores externos.
+¿Qué diferencia hay entre DDR4 y DDR5?,DDR5 es una generación más nueva de memoria RAM que ofrece mayores velocidades y mejor eficiencia energética comparado con DDR4.
+¿Qué es un ventilador con RGB?,Un ventilador de PC que incluye luces LED controlables para efectos visuales personalizados.
+¿Para qué sirve un controlador de bus SMB?,Gestiona la comunicación con dispositivos de bajo ancho de banda y sensores en la placa base.
+¿Qué es el formato M.2 para SSD?,Un estándar compacto para unidades de estado sólido que se conectan directamente a la placa madre sin cables.
+¿Cómo se mide la capacidad de una fuente de poder?,"En vatios (W), indica la máxima potencia eléctrica que puede suministrar de forma continua."
+¿Qué es un ventilador PWM?,Un ventilador controlado por modulación de ancho de pulso para ajustar su velocidad automáticamente según la temperatura.
+¿Para qué sirve el modo X3D Gaming en CPUs Ryzen?,Optimiza el uso de la caché 3D V-Cache para mejorar el rendimiento en juegos sacrificando hilos de ejecución.
+¿Qué es una eGPU?,Una unidad de procesamiento gráfico externa que se conecta a una laptop o PC para mejorar el rendimiento gráfico.
+¿Qué es coil whine y cómo puede mitigarse?,"Es el ruido provocado por vibraciones en bobinas eléctricas; puede mitigarse con filtros, mejores componentes o disipadores."
+¿Qué es un disipador líquido AIO?,Un sistema de refrigeración líquida todo en uno que circula líquido refrigerante para enfriar el CPU o GPU.
+¿Cómo influye la temperatura en el rendimiento del hardware?,"Altas temperaturas pueden causar thermal throttling, reduciendo el rendimiento para proteger componentes."
+¿Qué es un chipset en una placa base o placa madre?,"Es el conjunto de circuitos integrados que gestionan la comunicación entre la CPU, la memoria, los dispositivos y otros componentes."
+¿Qué es un chipset en una placa madre?,"Es el conjunto de circuitos integrados que gestionan la comunicación entre la CPU, la memoria, los dispositivos y otros componentes."
+¿Cómo funciona la tecnología NVMe en SSDs?,Permite acceder a los datos almacenados en unidades SSD a través de la interfaz PCIe para velocidades mucho mayores que SATA.
+¿Qué es la memoria caché?,Una memoria ultrarrápida ubicada dentro del procesador o cerca de él para almacenar datos e instrucciones de uso frecuente.
+¿Cómo afecta el número de núcleos al rendimiento del procesador?,"Más núcleos permiten realizar más tareas simultáneamente, mejorando el rendimiento en aplicaciones multihilo."
+¿Qué es un voltaje de núcleo (Vcore)?,Es la tensión eléctrica que alimenta al procesador para su funcionamiento.
+¿Qué función tiene un regulador de voltaje en la placa base o placa madre?,Mantiene un voltaje estable y adecuado para el procesador y otros componentes.
+¿Qué función tiene un regulador de voltaje en la placa madre?,Mantiene un voltaje estable y adecuado para el procesador y otros componentes.
+¿Qué significa TDP en un procesador?,"Thermal Design Power, la cantidad máxima de calor que el sistema de refrigeración debe disipar."
+¿Cómo se conecta una tarjeta gráfica dedicada a la placa base o placa madre?,Generalmente a través de una ranura PCI Express x16.
+¿Qué función tiene un regulador de voltaje en la placa madre?,Mantiene un voltaje estable y adecuado para el procesador y otros componentes.
+¿Qué es la sincronización vertical (V-Sync)?,Una tecnología que evita el desgarro de imagen sincronizando los cuadros por segundo con la tasa de refresco del monitor.
+¿Qué es el throttling térmico?,Una reducción automática de la velocidad del procesador para evitar daños por sobrecalentamiento.
+¿Qué es un módulo SO-DIMM?,Una versión pequeña de la memoria RAM usada principalmente en laptops.
+¿Cómo funciona el sistema RAID?,"Agrupa varios discos duros para mejorar velocidad, redundancia o ambas cosas."
+¿Qué es la latencia CAS en memoria RAM?,El tiempo que tarda la RAM en responder a una solicitud de lectura.
+¿Qué es la diferencia entre un monitor TN y un IPS?,Los paneles TN tienen menor tiempo de respuesta pero peores ángulos y colores; los IPS tienen mejor color y ángulo pero suelen ser más lentos.
+¿Qué es un conector SATA?,Un puerto para conectar discos duros y unidades SSD con interfaz SATA.
+¿Qué es el modo AHCI?,"Advanced Host Controller Interface, un modo que mejora el rendimiento y la compatibilidad de dispositivos SATA."
+¿Qué es un bus PCI Express?,Un estándar de conexión para tarjetas de expansión que ofrece alta velocidad de transferencia.
+¿Qué es un disipador pasivo?,Un disipador sin ventilador que usa solo su superficie para disipar calor.
+¿Cómo afecta la humedad al hardware?,Puede causar corrosión y fallos eléctricos si es excesiva.
+¿Qué es un divisor de frecuencia?,Un componente que reduce la frecuencia de la señal para sincronizar dispositivos.
+¿Qué es un puerto Thunderbolt?,"Una interfaz de alta velocidad para datos, video y carga, que combina PCIe y DisplayPort."
+¿Qué es la fragmentación de disco?,"Cuando los archivos se almacenan en bloques dispersos en el disco, ralentizando el acceso."
+¿Cómo se mide la velocidad de un disco duro?,"En RPM (revoluciones por minuto) para HDDs, y en MB/s para SSDs."
+¿Qué es el modo UEFI?,Una interfaz moderna que reemplaza al BIOS tradicional con más funcionalidades.
+¿Qué es un controlador SATA?,Gestiona la comunicación entre la placa base y los dispositivos SATA.
+¿Qué es un disipador de VRM?,Un disipador dedicado a los módulos reguladores de voltaje para evitar sobrecalentamiento.
+¿Qué es la frecuencia base y frecuencia turbo en CPUs?,"La frecuencia base es la velocidad estándar, y la turbo es la velocidad máxima temporal bajo carga."
+¿Qué es un filtro EMI?,Un filtro que reduce interferencias electromagnéticas en dispositivos electrónicos.
+¿Cómo influye el tamaño de la litografía en un procesador?,Un tamaño menor suele significar mayor eficiencia y menor consumo energético.
+¿Qué es un perfil XMP en memoria RAM?,Un perfil preconfigurado que permite activar automáticamente configuraciones avanzadas de velocidad y timings en la RAM.
+¿Qué es un BIOS?,Es el firmware básico que inicia y prueba el hardware de una computadora antes de arrancar el sistema operativo.
+¿Qué es el overclocking?,El proceso de aumentar la velocidad del reloj de un componente para mejorar su rendimiento más allá de las especificaciones de fábrica.
+¿Qué es un VRAM?,Memoria de video dedicada usada por la tarjeta gráfica para almacenar texturas y otros datos gráficos.
+¿Qué es la VRAM?,Memoria de video dedicada usada por la tarjeta gráfica para almacenar texturas y otros datos gráficos.
+¿Cómo funciona un ventilador PWM en PC?,Regula la velocidad del ventilador mediante una señal PWM para ajustar la refrigeración según la temperatura.
+¿Qué es el factor de forma ATX?,El estándar de tamaño y diseño de placas base y gabinetes para PCs de escritorio.
+¿Qué es un conector EPS en la fuente de poder?,Un conector de alimentación especial para suministrar energía estable al procesador.
+¿Cómo funciona la memoria virtual?,Extiende la memoria RAM usando espacio en el disco duro para almacenar datos temporales.
+¿Qué es un SSD NVMe?,Una unidad de estado sólido que usa la interfaz NVMe sobre PCIe para ofrecer altas velocidades.
+¿Qué es un chipset B550?,Un chipset para placas base que soporta procesadores AMD Ryzen con PCIe 4.0 y otras características.
+¿Qué es un conector Molex?,Un conector de alimentación de 4 pines usado en componentes antiguos o ciertos periféricos.
+¿Qué es el coil whine?,Un ruido agudo causado por vibraciones electromagnéticas en componentes electrónicos como las GPU.
+¿Qué es una fuente de poder modular?,Una fuente de poder que permite conectar solo los cables necesarios para reducir desorden y mejorar el flujo de aire.
+¿Qué es el perfil JEDEC en memoria RAM?,El estándar oficial que define las velocidades y timings básicos para módulos de RAM.
+¿Qué es un disipador con heatpipes?,Un disipador que usa tubos de calor para transportar y distribuir el calor de manera eficiente.
+¿Qué es la latencia CAS?,El tiempo que tarda la memoria RAM en responder a una solicitud de datos.
+¿Qué es un monitor con G-Sync?,Un monitor que sincroniza la tasa de refresco con la GPU Nvidia para evitar el tearing.
+¿Cómo funciona la conexión SATA III?,Proporciona velocidades de transferencia de hasta 6 Gbps para dispositivos de almacenamiento.
+¿Qué es la frecuencia base en procesadores?,La velocidad estándar a la que opera un procesador bajo condiciones normales.
+¿Qué es un condensador electrolítico?,Un componente electrónico usado para almacenar carga eléctrica y filtrar señales en circuitos.
+¿Qué es el throttling en CPUs?,La reducción automática de frecuencia para evitar daños por calor excesivo.
+¿Qué es la memoria DDR4?,Un tipo de memoria RAM que ofrece mayor velocidad y eficiencia energética que DDR3.
+¿Cómo se mide la capacidad de un disco duro?,"En gigabytes (GB) o terabytes (TB), indicando la cantidad total de datos que puede almacenar."
+¿Qué es el modo legacy BIOS?,El modo tradicional de BIOS que precede al modo UEFI en sistemas modernos.
+¿Qué es un perfil DOCP en memoria RAM?,Una configuración de overclocking automática para memorias DDR en placas base AMD.
+¿Qué es un ventilador con rodamiento hidráulico?,Un ventilador que usa un sistema de rodamiento para reducir ruido y aumentar durabilidad.
+¿Cómo se conecta una unidad M.2?,Directamente en una ranura M.2 en la placa base para conexión rápida de almacenamiento.
+¿Qué es un disipador activo?,Un disipador que incluye un ventilador para mejorar la disipación del calor.
+¿Qué es el tiempo de respuesta de un monitor?,"El tiempo que tarda un píxel en cambiar de color, afectando la nitidez en imágenes en movimiento."
+¿Qué es el firmware?,Software básico que controla el hardware de un dispositivo y está almacenado en memoria no volátil.
+¿Qué significa TDP en procesadores?,"Thermal Design Power, es la cantidad máxima de calor que un sistema de refrigeración debe disipar."
+¿Cómo funciona un disipador pasivo?,Disipa el calor mediante radiación y convección sin usar ventiladores.
+¿Qué es la velocidad de reloj en un CPU?,"La cantidad de ciclos por segundo que un procesador puede ejecutar, medida en GHz."
+¿Qué es una tarjeta madre?,La placa principal que conecta todos los componentes internos de una computadora.
+¿Qué es el bus PCIe?,"Interfaz para conectar tarjetas de expansión como GPU, SSD y otras al sistema."
+¿Qué es un controlador RAID?,Hardware o software que gestiona múltiples discos duros para redundancia o rendimiento.
+¿Qué es la velocidad de transferencia en redes?,Cantidad de datos que se pueden enviar o recibir por segundo en una conexión.
+¿Qué es un disipador de cobre?,Disipador que utiliza cobre para mejor conducción térmica frente al aluminio.
+¿Qué es el formato UEFI?,Firmware moderno que reemplaza al BIOS y ofrece más funciones y seguridad.
+¿Qué es la refrigeración líquida?,Sistema de enfriamiento que usa líquido para transferir el calor fuera del componente.
+¿Qué es la memoria RAM volátil?,Memoria que pierde su contenido cuando se apaga la energía.
+¿Qué es el número de núcleos en un procesador?,Cantidad de unidades de procesamiento independientes dentro de un CPU.
+¿Qué es un perfil XMP?,Configuración predefinida para memorias RAM que permite alcanzar su velocidad máxima.
+¿Qué es un puerto HDMI?,Interfaz para transmitir video y audio digital entre dispositivos.
+¿Qué es la frecuencia de refresco?,"Número de veces que un monitor actualiza la imagen por segundo, medida en Hz."
+¿Qué es un SSD SATA?,Unidad de estado sólido que usa la interfaz SATA para conectarse a la placa base.
+¿Qué es la latencia de red?,Retraso temporal en la transmisión de datos entre dispositivos en una red.
+¿Qué es un ventilador con control manual?,"Ventilador cuya velocidad se ajusta manualmente, sin automatización por temperatura."
+¿Qué es la refrigeración por aire?,Método de enfriamiento que utiliza ventiladores para disipar el calor de los componentes.
+¿Qué es un condensador cerámico?,Componente electrónico que almacena carga y filtra interferencias en circuitos digitales.
+¿Qué es el BIOS UEFI dual?,Sistema que permite tener dos firmware UEFI para recuperación ante fallos.
+¿Qué es un puerto DisplayPort?,Interfaz para transmitir video digital y audio con alta resolución.
+¿Qué es la frecuencia base y turbo?,Velocidad normal de un CPU y la velocidad máxima temporal bajo carga.
+¿Qué es un disipador con aletas?,Diseño de disipador que aumenta superficie para mejor disipación térmica.
+¿Qué es un ventilador con rodamiento de bolas?,Ventilador que usa bolas para reducir fricción y aumentar durabilidad.
+¿Qué es un chipset en la placa base?,"Conjunto de circuitos que gestionan la comunicación entre CPU, memoria y periféricos."
+¿Cómo funciona un disco duro HDD?,Almacena datos en platos magnéticos giratorios que son leídos por un cabezal.
+¿Qué es un puerto USB tipo C?,Conector reversible que permite transferencia de datos y carga eléctrica.
+¿Qué es la memoria virtual?,Espacio en disco que el sistema usa como RAM adicional cuando la RAM física se agota.
+¿Qué es el BIOS?,Firmware básico que inicia el hardware y carga el sistema operativo.
+¿Qué significa MHz?,"Megahertz, millones de ciclos por segundo, usado para medir frecuencia de reloj."
+¿Qué es un módulo de memoria RAM?,Unidad física que contiene chips de memoria para almacenar datos temporalmente.
+¿Qué es la placa base ATX?,Formato estándar de placa madre para computadoras de escritorio.
+¿Qué es la placa madre ATX?,Formato estándar de placa madre para computadoras de escritorio.
+¿Qué es la velocidad de transferencia SATA III?,Interfaz de almacenamiento con hasta 6 Gbps de velocidad.
+¿Qué es la refrigeración activa?,Sistema de enfriamiento que usa ventiladores o bombas para mover aire o líquido.
+¿Qué es la tecnología Hyper-Threading?,Simulación de múltiples núcleos en un solo núcleo físico para mejorar rendimiento.
+¿Qué es el buffer en hardware?,Área de memoria temporal para almacenar datos mientras se transfieren.
+¿Qué es el voltaje en componentes electrónicos?,Diferencia de potencial eléctrico que impulsa el flujo de corriente.
+¿Qué es un disipador de calor pasivo?,Disipador que disipa calor sin necesidad de ventiladores.
+¿Qué es la memoria ROM?,Memoria no volátil que almacena datos permanentes.
+¿Qué es la GPU dedicada?,Tarjeta gráfica independiente instalada en la placa base para tareas gráficas intensas.
+¿Qué es la frecuencia de reloj del procesador?,"Número de ciclos que el CPU realiza por segundo, determinando su velocidad."
+¿Qué es el ancho de banda en redes?,Cantidad máxima de datos que se pueden transmitir en una conexión por segundo.
+¿Qué es un controlador de memoria?,Circuito que gestiona el flujo de datos entre CPU y memoria RAM.
+¿Qué es la tecnología SLI?,Sistema para conectar dos o más GPUs Nvidia para trabajar en paralelo.
+¿Qué es un sistema RAID 0?,Configuración que une varios discos para aumentar velocidad pero sin redundancia.
+¿Qué es un ventilador de flujo axial?,Ventilador que mueve el aire en dirección paralela al eje de rotación.
+¿Qué es la memoria cache?,Memoria pequeña y rápida ubicada cerca del CPU para almacenar datos e instrucciones usadas frecuentemente.
+¿Qué es un bus de datos?,Canal por donde se transfieren datos entre los componentes de una computadora.
+¿Qué es la velocidad de reloj base de un procesador?,Frecuencia mínima garantizada a la que funciona un CPU sin overclocking.
+¿Qué es el thermal throttling?,Reducción automática de la velocidad del procesador para evitar sobrecalentamiento.
+¿Qué es un chipset Northbridge?,Parte del chipset que conecta la CPU con la memoria y la tarjeta gráfica.
+¿Qué es la memoria ECC?,Memoria con corrección de errores utilizada en servidores para mayor estabilidad.
+¿Qué es el formato M.2 en almacenamiento?,Estándar de factor de forma para unidades SSD compactas y rápidas.
+¿Qué es el tiempo de acceso en discos duros?,Tiempo que tarda el cabezal en posicionarse para leer o escribir datos.
+¿Qué es la interfaz PCI Express?,Canal de alta velocidad para conectar tarjetas de expansión como GPUs y SSDs.
+¿Qué es un ventilador de flujo cruzado?,Ventilador que mueve el aire perpendicular al eje de rotación para enfriar áreas específicas.
+¿Qué es la memoria swap?,Espacio en disco utilizado como extensión de la memoria RAM cuando está llena.
+¿Qué es un regulador de voltaje en placa base?,Circuito que suministra voltajes estables y adecuados a los componentes.
+¿Qué es la latencia CAS en RAM?,Cantidad de ciclos que tarda la RAM en entregar un dato después de una solicitud.
+¿Qué es el protocolo TCP/IP?,Conjunto de reglas que permiten la comunicación entre dispositivos en internet.
+¿Qué es el almacenamiento en la nube?,Almacenamiento de datos en servidores remotos accesibles vía internet.
+¿Qué es la arquitectura ARM?,Tipo de arquitectura de procesadores usada comúnmente en móviles y dispositivos embebidos.
+¿Qué es la memoria flash?,Tipo de memoria no volátil usada en SSDs y memorias USB.
+¿Qué es un controlador USB?,Componente que gestiona la comunicación entre dispositivos USB y la computadora.
+¿Qué es la placa base mini-ITX?,Formato compacto de placa madre para PCs pequeñas.
+¿Qué es la placa madre mini-ITX?,Formato compacto de placa madre para PCs pequeñas.
+¿Qué es la unidad de procesamiento central (CPU)?,Componente principal que realiza las instrucciones de un programa.
+¿Qué es la virtualización de hardware?,Tecnología que permite crear máquinas virtuales que emulan hardware físico.
+¿Qué es el caché L1 en procesadores?,Memoria cache más rápida y cercana al núcleo del procesador.
+¿Qué es la memoria DDR5?,Última generación de memoria RAM con mayor velocidad y eficiencia.
+¿Qué es la tasa de refresco en monitores?,Número de veces por segundo que la pantalla actualiza la imagen.
+¿Qué es la memoria integrada (embedded memory)?,Memoria incorporada dentro de un chip para mejorar la velocidad.
+¿Qué es un procesador multinúcleo?,CPU que contiene múltiples núcleos independientes para mejorar el procesamiento paralelo.
+¿Qué es la tecnología USB 3.0?,Estándar de USB que ofrece transferencias de datos hasta 5 Gbps.
+¿Qué es un sistema operativo?,Software que administra el hardware y recursos del computador y ofrece servicios a otros programas.
+¿Qué es un firewall?,Sistema de seguridad que controla el tráfico de red entrante y saliente según reglas establecidas.
+¿Qué es un kernel?,Parte central del sistema operativo que gestiona recursos y comunicación entre hardware y software.
+¿Qué es la latencia en informática?,Tiempo que tarda un sistema en responder a una solicitud.
+¿Qué es la resolución de pantalla?,Número de píxeles que se muestran en la pantalla en horizontal y vertical.
+¿Qué es la GPU integrada?,Unidad de procesamiento gráfico incorporada en el procesador o placa base.
+¿Qué es un monitor IPS?,Pantalla con tecnología que ofrece mejores colores y ángulos de visión.
+¿Qué es la memoria RAM dinámica (DRAM)?,Tipo de memoria que requiere refresco constante para mantener los datos.
+¿Qué es un servidor proxy?,Intermediario que gestiona solicitudes entre usuarios y servidores en internet.
+¿Qué es la frecuencia de actualización de un monitor?,Cantidad de veces por segundo que la imagen en pantalla se actualiza.
+¿Qué es la memoria flash NAND?,Tipo común de memoria flash usada en dispositivos de almacenamiento.
+¿Qué es la dirección IP?,Identificador único de un dispositivo en una red.
+¿Qué es la memoria SDRAM?,Memoria dinámica síncrona que trabaja sincronizada con el reloj del sistema.
+¿Qué es un router?,Dispositivo que dirige el tráfico de datos entre redes diferentes.
+¿Qué es el latencia de ping?,Tiempo que tarda un paquete de datos en viajar de origen a destino y volver.
+¿Qué es un sistema RAID 1?,Configuración que duplica datos en dos discos para redundancia y seguridad.
+¿Qué es el protocolo HTTP?,Protocolo usado para transferir páginas web en internet.
+¿Qué es la memoria caché L2?,Memoria intermedia entre L1 y la RAM que acelera el acceso a datos del CPU.
+¿Qué es un panel OLED?,Pantalla que usa diodos orgánicos emisores de luz para colores vibrantes y negros profundos.
+¿Qué es la latencia de disco duro?,Tiempo que tarda un disco en localizar y leer datos.
+¿Qué es un archivo ejecutable?,Archivo que contiene instrucciones para que el computador realice tareas específicas.
+¿Qué es la interfaz SATA?,Conector para discos duros y unidades SSD que permite transferencias rápidas.
+¿Qué es un sistema operativo de 64 bits?,Sistema operativo que puede manejar más memoria y procesar datos en bloques de 64 bits.
+¿Qué es la velocidad de reloj en un procesador?,"Frecuencia a la que un procesador ejecuta instrucciones, medida en GHz."
+¿Qué es la virtualización?,Tecnología que permite crear entornos virtuales para ejecutar múltiples sistemas operativos en un solo hardware.
+¿Qué es una dirección MAC?,Identificador único asignado a la tarjeta de red de un dispositivo.
+¿Qué es un sistema de archivos?,Método y estructura que un sistema operativo usa para organizar y almacenar archivos.
+¿Qué es un controlador de dispositivo (driver)?,Software que permite que el sistema operativo se comunique con un hardware específico.
+¿Qué es la memoria RAM DDR4?,Tipo de memoria RAM con mejoras en velocidad y eficiencia energética sobre versiones anteriores.
+¿Qué es un núcleo de CPU?,Unidad dentro de un procesador que ejecuta instrucciones de manera independiente.
+¿Qué es la cache L1?,Memoria ultrarrápida dentro del procesador para acelerar el acceso a datos frecuentes.
+¿Qué es la computación en la nube?,Uso de servicios y almacenamiento a través de internet en lugar de en hardware local.
+¿Qué es un proxy inverso?,Servidor que recibe solicitudes en nombre de otros servidores para distribuir carga o aumentar seguridad.
+¿Qué es un algoritmo?,Conjunto de instrucciones ordenadas para realizar una tarea o resolver un problema.
+¿Qué es un SSD M.2?,Unidad de estado sólido en formato pequeño y compacto que se conecta directamente a la placa base.
+¿Qué es un kernel monolítico?,Tipo de kernel donde todos los servicios del sistema operativo corren en el mismo espacio de memoria.
+¿Qué es la memoria EEPROM?,Memoria que puede ser borrada y reprogramada eléctricamente para almacenar datos permanentes.
+¿Qué es un sistema de archivos NTFS?,"Sistema de archivos usado por Windows que soporta permisos, encriptación y archivos grandes."
+¿Qué es un punto de acceso Wi-Fi?,Dispositivo que permite la conexión inalámbrica a una red local.
+¿Qué es la resolución Full HD?,Pantalla con una resolución de 1920x1080 píxeles.
+¿Qué es la latencia de entrada?,Retraso entre la acción del usuario y la respuesta del sistema.
+¿Qué es la compresión de datos?,Proceso de reducir el tamaño de un archivo para facilitar su almacenamiento o transmisión.
+¿Qué es un servidor DNS?,Sistema que traduce nombres de dominio en direcciones IP.
+¿Qué es un sistema RAID 5?,Configuración que combina redundancia y mejora en velocidad usando paridad distribuida.
+¿Qué es el overclocking del GPU?,Aumentar la frecuencia de la tarjeta gráfica para mejorar su rendimiento.
+¿Qué es una pantalla táctil capacitiva?,Pantalla que detecta el contacto a través de la conductividad eléctrica del cuerpo.
+¿Qué es un malware?,"Software malicioso diseñado para dañar, interrumpir o acceder sin permiso a sistemas informáticos."
+¿Qué es un nodo en redes?,"Cualquier dispositivo conectado a una red que puede enviar, recibir o reenviar información."
+¿Qué es la computación cuántica?,Campo de la informática basado en principios de mecánica cuántica para procesar información.
+¿Qué es un buffer?,Área de memoria usada para almacenar datos temporalmente mientras se transfieren.
+¿Qué es una dirección IPv6?,Formato de dirección IP con 128 bits para soportar un número mayor de dispositivos.
+¿Qué es un firewall de hardware?,Dispositivo físico que protege una red filtrando el tráfico no autorizado.
+¿Qué es el phishing?,Técnica fraudulenta para obtener datos personales haciéndose pasar por una entidad confiable.
+¿Qué es la memoria caché L3?,Memoria compartida entre núcleos del procesador para mejorar el acceso a datos.
+¿Qué es la arquitectura x86?,Arquitectura de procesadores utilizada en la mayoría de las PC y laptops actuales.
+¿Qué es la tarjeta madre (motherboard)?,Placa base donde se conectan todos los componentes principales de una computadora.
+¿Qué es la alimentación modular en una fuente de poder?,Diseño que permite conectar solo los cables necesarios para evitar desorden.
+¿Qué es la tasa de bits (bitrate) en video?,"Cantidad de datos procesados por segundo en un video, afectando su calidad."
+¿Qué es un sistema operativo en tiempo real?,SO diseñado para responder a eventos en tiempo garantizado.
+¿Qué es un sistema operativo de tiempo compartido?,SO que permite a varios usuarios usar el sistema simultáneamente compartiendo recursos.
+¿Qué es el cifrado de datos?,Proceso de convertir datos en un código para evitar accesos no autorizados.
+¿Qué es una dirección IP estática?,Dirección IP fija asignada manualmente a un dispositivo.
+¿Qué es una dirección IP dinámica?,Dirección IP que se asigna automáticamente y puede cambiar con el tiempo.
+¿Qué es un dispositivo plug and play?,Hardware que se configura automáticamente al conectarse sin necesidad de instalación manual.
+¿Qué es un RAID 0?,"Configuración de almacenamiento que une múltiples discos para mejorar velocidad, sin redundancia."
+¿Qué es la tasa de refresco de un monitor?,"Número de veces que la pantalla se actualiza por segundo, medida en Hz."
+¿Qué es la resolución 4K?,Pantalla con una resolución aproximada de 3840x2160 píxeles.
+¿Qué es un sistema BIOS?,Firmware que inicializa el hardware durante el arranque de la computadora.
+¿Qué es un sistema UEFI?,Interfaz moderna que reemplaza al BIOS con más funcionalidades y mejor seguridad.
+¿Qué es un sistema de enfriamiento por aire?,Método que usa ventiladores y disipadores para mantener baja la temperatura de componentes.
+¿Qué es un bit?,"La unidad mínima de información en informática, que puede ser 0 o 1."
+¿Qué es un byte?,Conjunto de 8 bits que representa un carácter o valor en computación.
+¿Qué es una dirección IP pública?,Dirección IP visible y accesible desde internet.
+¿Qué es una dirección IP privada?,Dirección IP utilizada dentro de una red local y no accesible directamente desde internet.
+¿Qué es la latencia en videojuegos?,Retraso entre la acción del jugador y la respuesta del juego en pantalla.
+¿Qué es la realidad aumentada?,Tecnología que superpone información digital sobre el entorno real.
+¿Qué es la realidad virtual?,Simulación digital que crea un entorno inmersivo e interactivo para el usuario.
+¿Qué es un sistema de archivos FAT32?,"Formato de almacenamiento compatible con múltiples sistemas, pero con limitaciones en tamaño de archivo."
+¿Qué es un kernel híbrido?,Kernel que combina características de monolítico y microkernel para optimizar rendimiento y estabilidad.
+¿Qué es la memoria GDDR?,Tipo de memoria específica para tarjetas gráficas que ofrece alta velocidad.
+¿Qué es el puerto VGA?,Conector analógico para transmisión de video usado en monitores antiguos.
+¿Qué es un bus PCIe?,Interfaz rápida para conectar tarjetas de expansión a la placa base.
+¿Qué es la virtualización anidada?,Capacidad de ejecutar una máquina virtual dentro de otra máquina virtual.
+¿Qué es un sistema de archivos exFAT?,Formato optimizado para dispositivos de almacenamiento flash con archivos grandes.
+¿Qué es la protección contra escritura?,Función que impide modificar o borrar datos en un dispositivo de almacenamiento.
+¿Qué es un hotspot Wi-Fi?,Lugar o dispositivo que proporciona acceso inalámbrico a internet.
+¿Qué es la frecuencia base de una CPU?,Velocidad mínima garantizada a la que un procesador puede operar.
+¿Qué es el turbo boost en procesadores?,Tecnología que aumenta temporalmente la frecuencia del CPU para tareas exigentes.
+¿Qué es un nodo de red?,Cualquier dispositivo conectado a una red que puede enviar o recibir datos.
+¿Qué es la QoS (Calidad de Servicio)?,Mecanismo para priorizar ciertos tipos de tráfico en una red.
+¿Qué es un ataque DDoS?,Intento malicioso de saturar un servidor con tráfico para hacerlo inaccesible.
+¿Qué es un sistema de archivos journaling?,Sistema que registra cambios antes de aplicarlos para evitar corrupción.
+¿Qué es un sistema de archivos ext4?,Sistema de archivos moderno usado en Linux con soporte para archivos grandes y journaling.
+¿Qué es un firewall de software?,Programa que controla el acceso a una computadora bloqueando tráfico no deseado.
+¿Qué es un servidor web?,Computadora que almacena páginas web y las entrega a los navegadores.
+¿Qué es un cable de fibra óptica?,Cable que transmite datos usando pulsos de luz para alta velocidad y larga distancia.
+¿Qué es un sistema de archivos HFS+?,Formato usado por macOS para organizar archivos en discos.
+¿Qué es la memoria integrada?,Memoria que forma parte del mismo chip del procesador para acelerar el acceso a datos.
+¿Qué es el protocolo HTTPS?,Versión segura de HTTP que cifra la comunicación entre navegador y servidor.
+¿Qué es un puerto RJ-45?,Conector estándar para cables Ethernet en redes de área local.
+¿Qué es un hotspot móvil?,Función que permite compartir la conexión de datos de un celular con otros dispositivos.
+¿Qué es la conectividad Bluetooth?,Tecnología inalámbrica para conectar dispositivos a corta distancia.
+¿Qué es un sistema NAS?,Dispositivo de almacenamiento conectado a la red para compartir archivos entre usuarios.
+¿Qué es la resolución QHD?,Pantalla con resolución de 2560x1440 píxeles.
+¿Qué es la memoria RAM estática (SRAM)?,Tipo de memoria rápida usada para caché que no necesita refrescarse.
+¿Qué es un bus de expansión?,Canal para conectar dispositivos adicionales a la computadora.
+¿Qué es un sistema operativo multitarea?,SO que permite ejecutar varios programas simultáneamente.
+¿Qué es un token de seguridad?,Dispositivo físico o virtual que genera códigos para autenticar usuarios.
+¿Qué es un sistema de archivos ZFS?,Sistema avanzado con protección contra corrupción y soporte para grandes volúmenes.
+¿Qué es un puerto FireWire?,"Conector para transferencia rápida de datos, usado especialmente en audio y video."
+¿Qué es un firmware?,Software básico almacenado en hardware que controla dispositivos.
+¿Qué es la densidad de píxeles?,Cantidad de píxeles por pulgada en una pantalla que determina su nitidez.
+¿Qué es un sistema de refrigeración pasiva?,Método de disipación de calor sin uso de ventiladores ni partes móviles.
+¿Qué es un servidor FTP?,Servidor que permite la transferencia de archivos entre computadoras.
+¿Qué es el latency jitter?,Variación en el tiempo de latencia que puede afectar la calidad de transmisión.
+¿Qué es un switch de red?,Dispositivo que conecta varios dispositivos en una red local para gestionar tráfico.
+¿Qué es la interfaz USB 3.0?,Versión de USB que soporta velocidades de transferencia de hasta 5 Gbps.
+¿Qué es la RAM virtual?,Uso de espacio en disco para simular memoria RAM cuando esta está llena.
+¿Qué es un servidor DHCP?,Servidor que asigna automáticamente direcciones IP a dispositivos en una red.
+¿Qué es la resolución WXGA?,Pantalla con resolución de 1280x800 píxeles.
+¿Qué es un cable CAT6?,Cable de red que soporta velocidades gigabit con menor interferencia.
+¿Qué es un bus USB?,Conjunto de líneas que transportan datos entre dispositivos USB y la computadora.
+¿Qué es un teclado mecánico?,Teclado que usa interruptores físicos para cada tecla con respuesta táctil y sonora.
+¿Qué es la velocidad de transferencia en red?,Cantidad de datos que pueden enviarse o recibirse por segundo en una red.
+¿Qué es la tecnología Bluetooth Low Energy (BLE)?,Versión eficiente en consumo energético para comunicaciones Bluetooth.
+¿Qué es la interferencia electromagnética?,Ruido que afecta la señal de comunicación electrónica.
+¿Qué es un firewall software?,Programa que protege una computadora filtrando el tráfico de red.
+¿Qué es la caché de disco?,Memoria temporal para acelerar el acceso a datos almacenados en disco.
+¿Qué es la velocidad de transferencia de datos?,"Cantidad de datos que se pueden mover en un tiempo determinado, medida en Mbps o Gbps."
+¿Qué es un sistema de archivos JFS?,Sistema de archivos de alto rendimiento desarrollado por IBM para Linux.
+¿Qué es la codificación de caracteres UTF-8?,Estándar para representar texto en computadoras usando hasta 4 bytes por carácter.
+¿Qué es un chip TPM?,Módulo de plataforma segura para almacenar claves criptográficas y proteger datos.
+¿Qué es un microcontrolador?,"Un chip pequeño que controla dispositivos electrónicos realizando tareas específicas."
+¿Qué es un chip FPGA?,"Un chip programable que puede configurarse para realizar diferentes funciones digitales."
+¿Qué es un ASIC?,"Circuito integrado diseñado para realizar una tarea específica muy eficiente."
+¿Qué es un chip GPU?,"Unidad de procesamiento gráfico especializada en renderizar imágenes y video."
+¿Qué es un chip CPU?,"Unidad central de procesamiento, el cerebro del computador que ejecuta instrucciones."
+¿Qué es un chip NFC?,"Chip que permite la comunicación inalámbrica de corto alcance entre dispositivos."
+¿Qué es un chip RFID?,"Chip que usa radiofrecuencia para identificar objetos y almacenar información."
+¿Qué es un chip EEPROM?,"Memoria no volátil que puede ser reprogramada eléctricamente para almacenar datos."
+¿Qué es un chip BIOS?,"Programa almacenado en un chip que inicia el sistema cuando prendes la computadora."
+¿Qué es un chip SoC?,"System on Chip, un chip que integra múltiples componentes de un sistema completo."
+¿Qué es un chip DRAM?,"Memoria de acceso aleatorio dinámica usada como memoria principal en computadoras."
+¿Qué es un chip flash?,"Memoria no volátil que puede borrarse y reprogramarse electrónicamente, usada en USB y SSDs."
+¿Qué es un chip modem?,"Dispositivo que convierte señales digitales en analógicas para transmisión por teléfono."
+¿Qué es un chip sensor?,"Chip que detecta cambios físicos o químicos y los convierte en señales eléctricas."
+¿Qué es un chip?,"Un chip es un pequeño componente electrónico que contiene circuitos integrados y se usa para ejecutar funciones específicas dentro de dispositivos electrónicos."
+Microchip,"Un microchip es un tipo de chip muy pequeño que contiene circuitos integrados para controlar y procesar información en dispositivos electrónicos."
+¿Qué es un dominio DNS?,Nombre legible que identifica un sitio web en internet.
+¿Qué es la autenticación biométrica?,Método de seguridad que usa características físicas como huellas o iris.
+¿Qué es un script?,Archivo que contiene comandos ejecutables para automatizar tareas.
+¿Qué es un archivo comprimido?,Archivo que reduce su tamaño para facilitar almacenamiento o transferencia.
+¿Qué es un sistema operativo Unix?,Sistema operativo multitarea y multiusuario usado en servidores y estaciones de trabajo.
+¿Qué es un microprocesador?,Circuito integrado que ejecuta instrucciones de programas.
+¿Qué es la tecnología de doble canal (Dual Channel) en RAM?,Modo que permite a la memoria operar en paralelo para mejorar rendimiento.
+¿Qué es el protocolo SSH?,Protocolo seguro para acceder remotamente a computadoras.
+¿Qué es la frecuencia de reloj base (Base Clock)?,Velocidad base a la que opera un componente de hardware.
+¿Qué es la capacidad de almacenamiento?,Cantidad máxima de datos que un dispositivo puede guardar.
+¿Qué es un dispositivo IoT?,Dispositivo conectado a internet que recopila y transmite datos.
+¿Qué es el buffer en redes?,Área temporal donde se almacenan datos mientras se procesan o transmiten.
+¿Qué es un certificado digital?,Documento electrónico que autentica la identidad en internet.
+¿Qué es la tecnología RAID?,Conjunto de métodos para combinar múltiples discos duros para mejorar rendimiento o seguridad.
+¿Qué es la transferencia por USB 3.0?,Estándar USB con velocidad de hasta 5 Gbps.
+¿Qué es la dirección IP pública?,Dirección que identifica a un dispositivo en internet.
+¿Qué es un software libre?,"Software que puede usarse, modificarse y distribuirse libremente."
+¿Qué es un disco duro híbrido (SSHD)?,Unidad que combina un disco duro mecánico con una pequeña memoria SSD.
+¿Qué es un dispositivo Bluetooth?,Equipo que usa tecnología Bluetooth para comunicación inalámbrica.
+¿Qué es el modo seguro en Windows?,Modo que inicia el sistema operativo con los controladores mínimos necesarios.
+¿Qué es el protocolo POP3?,Protocolo para recibir correos electrónicos desde un servidor.
+¿Qué es la memoria RAM ECC?,RAM con capacidad de corregir errores automáticamente para mayor estabilidad.
+¿Qué es el protocolo IMAP?,Protocolo para gestionar correos electrónicos almacenados en un servidor.
+¿Qué es el sistema operativo Chrome OS?,Sistema basado en Linux desarrollado por Google para computadoras Chromebooks.
+¿Qué es un driver gráfico?,Software que controla el funcionamiento de la tarjeta gráfica.
+¿Qué es un dispositivo periférico?,"Dispositivo externo conectado a una computadora, como teclado o impresora."
+¿Qué es el protocolo UDP?,Protocolo de comunicación rápido que no garantiza la entrega de datos.
+¿Qué es la tasa de bits (bitrate) en audio?,Cantidad de bits procesados por segundo en un archivo de audio.
+¿Qué es el sistema de archivos HFS+?,Sistema de archivos usado en versiones antiguas de macOS.
+¿Qué es un sistema operativo embebido?,Sistema diseñado para controlar dispositivos específicos con recursos limitados.
+¿Qué es la sincronización de doble vía en USB?,Comunicación donde ambos dispositivos pueden enviar y recibir datos simultáneamente.
+¿Qué es un dispositivo Plug and Play?,Dispositivo que se configura automáticamente al conectarse a una computadora.
+¿Qué es el sistema de archivos exFAT?,Sistema compatible con almacenamiento flash y dispositivos grandes.
+¿Qué es la tasa de transferencia SATA III?,Estándar para discos duros y SSDs con velocidad máxima de 6 Gbps.
+¿Qué es un protocolo de red TCP?,Protocolo que asegura la entrega correcta y ordenada de datos en una red.
+¿Qué es un protocolo de red UDP?,Protocolo simple que envía datos sin asegurar la entrega.
+¿Qué es la dirección IP privada?,Dirección usada dentro de redes locales y no accesible directamente desde internet.
+¿Qué es la función de overclocking?,Proceso de aumentar la velocidad del reloj de un componente para mejorar su rendimiento.
+¿Qué es el sistema de archivos VFAT?,Extensión de FAT que soporta nombres de archivos largos.
+¿Qué es la API (Interfaz de Programación de Aplicaciones)?,Conjunto de reglas para que software interactúe con otros programas o hardware.
+¿Qué es el protocolo ARP?,Protocolo para asociar direcciones IP con direcciones MAC en una red local.
+¿Qué es la conexión Wi-Fi ad hoc?,Red inalámbrica directa entre dispositivos sin un punto de acceso.
+¿Qué es la arquitectura de Von Neumann?,Diseño clásico de computadoras que usa una memoria compartida para instrucciones y datos.
+¿Qué es un sistema de archivos LVM?,Volumen lógico que permite gestionar discos y particiones de forma flexible.
+¿Qué es el protocolo FTP?,Protocolo para transferencia de archivos entre computadoras en red.
+¿Qué es una IP dinámica?,Dirección IP que cambia cada vez que el dispositivo se conecta a la red.
+¿Qué es una IP estática?,Dirección IP fija que no cambia con el tiempo.
+¿Qué es el protocolo DHCP?,Protocolo que asigna automáticamente direcciones IP a los dispositivos en una red.
+¿Qué es un SSD?,Dispositivo de almacenamiento rápido basado en memoria flash.
+¿Qué es un HDD?,Disco duro mecánico usado para almacenar datos de forma permanente.
+¿Qué es la GPU?,Unidad de procesamiento gráfico responsable de renderizar imágenes y videos.
+¿Qué es el CPU?,Unidad central de procesamiento que ejecuta las instrucciones del sistema.
+¿Qué es la tasa de refresco?,Número de veces por segundo que la pantalla actualiza su imagen.
+¿Qué es la latencia?,Retraso entre el envío y la recepción de datos en una red.
+¿Qué es un protocolo de red?,Conjunto de reglas que definen cómo se transmiten los datos en una red.
+¿Qué es el HTML?,Lenguaje de marcado usado para crear páginas web.
+¿Qué es el CSS?,Lenguaje usado para diseñar y dar estilo a páginas web.
+¿Qué es el JavaScript?,Lenguaje de programación que añade interactividad a las páginas web.
+¿Qué es una API?,Interfaz que permite que diferentes programas interactúen entre sí.
+¿Qué es un DNS?,Sistema que traduce nombres de dominio en direcciones IP.
+¿Qué es la caché?,Memoria rápida que almacena datos de uso frecuente para acelerar el acceso.
+¿Qué es un sistema operativo Linux?,Sistema operativo de código abierto basado en Unix.
+¿Qué es una máquina virtual?,Simulación de un sistema informático dentro de otro.
+¿Qué es un botnet?,Red de dispositivos infectados controlados remotamente para realizar ataques.
+¿Qué es un antivirus?,Programa que detecta y elimina software malicioso.
+¿Qué es un firewall hardware?,Dispositivo físico que protege una red filtrando el tráfico no deseado.
+¿Qué es el protocolo TCP?,Protocolo que garantiza la entrega correcta de datos en una red.
+¿Qué es la nube (cloud computing)?,Modelo que permite acceder a recursos y servicios informáticos a través de internet.
+¿Qué es un servidor?,Computadora que proporciona servicios a otras computadoras en una red.
+¿Qué es un cliente?,Dispositivo o programa que solicita servicios a un servidor.
+¿Qué es un switch?,Dispositivo que conecta múltiples dispositivos dentro de una misma red local.
+¿Qué es un cable Ethernet?,Cable usado para conectar dispositivos en una red local.
+¿Qué es Wi-Fi?,Tecnología inalámbrica para conectar dispositivos a internet o redes locales.
+¿Qué es Bluetooth?,Tecnología inalámbrica para comunicación de corto alcance entre dispositivos.
+¿Qué es un proxy?,Servidor intermediario que actúa entre un cliente y el destino final en la red.
+¿Qué es un certificado SSL?,Documento que asegura una conexión segura entre navegador y servidor web.
+¿Qué es un firewall de aplicaciones?,Sistema que protege aplicaciones específicas de ataques o accesos no autorizados.
+¿Qué es la criptografía?,Estudio y práctica de técnicas para asegurar la comunicación.
+¿Qué es un hash?,Valor único generado a partir de datos para verificar su integridad.
+¿Qué es un phishing?,Técnica para engañar usuarios y obtener información confidencial.
+¿Qué es la autenticación multifactor?,Método de seguridad que requiere más de una forma de verificación.
+¿Qué es la nube pública?,Servicios en la nube disponibles para el público general.
+¿Qué es la nube privada?,Servicios en la nube diseñados para uso exclusivo de una organización.
+¿Qué es la copia de seguridad (backup)?,Duplicado de datos para prevenir pérdidas.
+¿Qué es un kernel basico?,Kernel que solo incluye funciones básicas y delega el resto a procesos externos.
+¿Qué es un bootloader?,Programa que carga el sistema operativo al iniciar la computadora.
+¿Qué es la memoria caché L1?,Memoria ultrarrápida integrada en el CPU para acceso inmediato.
+¿Qué es un controlador de dispositivo?,Software que permite que el sistema operativo use hardware específico.
+¿Qué es una partición?,Sección lógica de un disco duro que puede contener un sistema de archivos.
+¿Qué es un sector?,Unidad mínima de almacenamiento en un disco duro.
+¿Qué es la fragmentación?,"Estado donde los archivos se almacenan en partes dispersas, ralentizando el acceso."
+¿Qué es un sistema operativo de tiempo real (RTOS)?,Sistema diseñado para procesar datos en tiempos estrictos y predecibles.
+¿Qué es la computación distribuida?,Modelo que usa múltiples computadoras para resolver problemas complejos.
+¿Qué es la API REST?,Estilo arquitectónico para diseñar servicios web simples y escalables.
+¿Qué es la computación en la periferia (edge computing)?,Procesamiento de datos cerca de la fuente para reducir latencia.
+¿Qué es la inteligencia artificial (IA)?,Campo de la informática que crea sistemas capaces de realizar tareas inteligentes.
+¿Qué es el machine learning?,Subcampo de IA que permite a sistemas aprender y mejorar con datos.
+¿Qué es un firewall de próxima generación (NGFW)?,Firewall avanzado con capacidades de inspección profunda y prevención de amenazas.
+¿Qué es el protocolo SMTP?,Protocolo usado para enviar correos electrónicos.
+¿Qué es la tokenización?,Proceso de sustituir datos sensibles por valores irreversibles para seguridad.
+¿Qué es el sistema de archivos APFS?,Sistema de archivos moderno usado en macOS para mayor rendimiento y seguridad.
+¿Qué es un contenedor de software?,Unidad que empaqueta una aplicación y sus dependencias para facilitar su despliegue.
+¿Qué es Docker?,Plataforma que automatiza la creación y gestión de contenedores.
+¿Qué es Kubernetes?,Sistema para automatizar la implementación y gestión de aplicaciones en contenedores.
+¿Qué es un script batch?,Archivo que contiene comandos para automatizar tareas en Windows.
+¿Qué es un sistema de control de versiones?,Herramienta que gestiona cambios y versiones de archivos y código.
+¿Qué es Git?,Sistema de control de versiones distribuido muy popular en desarrollo de software.
+¿Qué es la infraestructura como código (IaC)?,Gestión y provisión de infraestructura mediante archivos de configuración.
+¿Qué es la nube híbrida?,Combinación de nubes públicas y privadas para mayor flexibilidad.
+¿Qué es un servidor web Apache?,Servidor HTTP de código abierto muy usado para alojar sitios web.
+¿Qué es un servidor web Nginx?,Servidor web eficiente y liviano para manejar grandes volúmenes de tráfico.
+¿Qué es un ataque de ingeniería social?,Manipulación psicológica para obtener información confidencial.
+¿Qué es un archivo de registro (log)?,Archivo que almacena eventos y actividades de un sistema o aplicación.
+¿Qué es un certificado wildcard?,Certificado SSL que protege múltiples subdominios de un dominio principal.
+¿Qué es el protocolo ICMP?,Protocolo usado para enviar mensajes de control en redes.
+¿Qué es un DNS dinámico?,Servicio que actualiza automáticamente la dirección IP asociada a un dominio.
+¿Qué es una computadora?,Una máquina que procesa datos y realiza tareas mediante programas.
+¿Qué función tiene la memoria ROM?,Almacena datos que no cambian y se usan para arrancar la computadora.
+¿Qué es una ranura DIMM?,El lugar en la placa base donde se instala la memoria RAM.
+¿Qué es el conector ATX 24 pines?,Conector principal que suministra energía a la placa base.
+¿Qué es un zócalo de CPU?,El lugar donde se coloca el procesador en la placa base.
+¿Qué es un puente sur?,Chip que conecta dispositivos lentos como USB y discos duros.
+¿Qué es un puente norte?,"Chip que conecta CPU, memoria y gráficos en placas antiguas."
+¿Qué es el backplate?,Placa que sostiene disipadores o tarjetas gráficas en la parte trasera.
+¿Qué es un ventilador de caja?,Ventilador general que ayuda a mover aire dentro del gabinete.
+¿Qué es la pasta térmica?,Material que mejora la transferencia de calor entre CPU y disipador.
+¿Qué es la fuente modular?,Fuente de poder cuyos cables se pueden conectar o desconectar según necesidad.
+¿Qué es un cable EPS?,Cable que suministra energía extra al procesador.
+¿Qué es un conector SATA power?,Conector que suministra energía a discos duros y SSD.
+¿Qué es la tarjeta de sonido integrada?,Audio incorporado dentro de la placa base.
+¿Qué es un conector DisplayPort?,Puerto para conectar monitores con alta calidad y sonido.
+¿Qué es la latencia de la memoria RAM?,Tiempo que tarda la RAM en responder a una solicitud.
+¿Qué es un disco NVMe?,Disco SSD muy rápido que se conecta directamente a la placa base.
+¿Qué es la frecuencia base del procesador?,Velocidad mínima a la que opera el CPU.
+¿Qué es la frecuencia turbo del procesador?,Velocidad máxima temporal que puede alcanzar el CPU.
+¿Qué es el throttling?,Reducción automática de velocidad para evitar sobrecalentamiento.
+¿Qué es un disipador líquido?,Sistema de refrigeración que usa agua para bajar temperaturas.
+¿Qué es un ventilador RGB?,Ventilador que tiene luces de colores.
+¿Qué es un conector USB-C?,Conector USB reversible y rápido.
+¿Qué es la ranura M.2?,Conector pequeño para discos SSD rápidos.
+¿Qué es un conector PCI Express?,Ranura para conectar tarjetas gráficas y otras expansiones rápidas.
+¿Qué es un ventilador trasero?,Ventilador que expulsa aire caliente hacia afuera del gabinete.
+¿Qué es un ventilador frontal?,Ventilador que introduce aire fresco al gabinete.
+¿Qué es un disco duro externo?,Dispositivo de almacenamiento que se conecta por USB o cable.
+¿Qué es un lector de tarjetas SD?,Dispositivo que lee tarjetas de memoria.
+¿Qué es el conector HDMI?,Puerto para conectar dispositivos de video y audio.
+¿Qué es el puerto Ethernet?,Conector para conectar la computadora a internet por cable.
+¿Qué es un módulo de RAM DDR4?,Tarjeta de memoria rápida para computadoras modernas.
+¿Qué es el chipset?,Circuito que controla la comunicación entre CPU y otros componentes.
+¿Qué es un controlador de disco?,Circuito que controla cómo funciona el disco duro.
+¿Qué es la BIOS?,Programa básico que inicia el hardware de la computadora.
+¿Qué es un disco SSD?,Dispositivo de almacenamiento rápido que usa memoria flash.
+¿Qué es un ventilador de CPU?,Ventilador dedicado a enfriar el procesador.
+¿Qué es la caché L1?,Memoria muy rápida dentro del procesador.
+¿Qué es la caché L3?,Memoria caché más grande que ayuda al CPU.
+¿Qué es la velocidad del reloj del procesador?,Cuántas instrucciones puede procesar por segundo.
+¿Qué es un disco duro magnético?,Disco que guarda datos con platos giratorios y cabezas magnéticas.
+¿Qué es un módulo de memoria DDR3?,Versión anterior de memoria RAM.
+¿Qué es el conector VGA?,Puerto antiguo para conectar monitores.
+¿Qué es la tarjeta gráfica integrada?,Gráficos que vienen dentro del procesador o placa base.
+¿Qué es la tarjeta gráfica dedicada?,Tarjeta separada que ofrece mejor rendimiento gráfico.
+¿Qué es la placa base?,Tarjeta principal donde se conectan todos los componentes.
+¿Qué es la placa madre?,Tarjeta principal donde se conectan todos los componentes.
+¿Qué es una motherboard?,Tarjeta principal donde se conectan todos los componentes.
+¿Qué es la fuente de poder?,Dispositivo que convierte la electricidad para la computadora.
+¿Qué es un ventilador para GPU?,Ventilador que enfría la tarjeta gráfica.
+¿Qué es un cable SATA?,Cable para conectar discos duros y SSD a la placa base.
+¿Qué es el puerto FireWire?,Puerto para conectar dispositivos de audio o video.
+¿Qué es un disipador de chipset?,Disipador que enfría el chipset de la placa base.
+¿Qué es el conector PCI?,Puerto antiguo para tarjetas de expansión.
+¿Qué es la velocidad de la memoria RAM?,Medida en MHz que indica la rapidez de la RAM.
+¿Qué es el chasis?,Estructura metálica que sostiene todos los componentes.
+¿Qué es la batería CMOS?,Pequeña batería que mantiene la configuración del sistema.
+¿Qué es un puerto de audio?,Conector para auriculares o micrófono.
+¿Qué es la ranura PCI?,Lugar donde se insertan tarjetas adicionales.
+¿Qué es la tarjeta de red?,Componente que conecta la computadora a internet.
+¿Qué es el cable de alimentación ATX?,Cable principal que alimenta la placa base.
+¿Qué es un conector para ventiladores?,Conector donde se enchufa el ventilador.
+¿Qué es el backplate de una GPU?,Placa trasera que refuerza la tarjeta gráfica.
+¿Qué es el conector Molex?,Conector de energía para dispositivos antiguos.
+¿Qué es la frecuencia del monitor?,Número de veces que la pantalla actualiza la imagen por segundo.
+¿Qué es la memoria DDR?,Tipo de memoria RAM usada en las computadoras.
+¿Qué es el conector USB 3.0?,Puerto USB más rápido para conectar dispositivos.
+¿Qué es un teclado?,Dispositivo que permite ingresar texto y comandos mediante teclas.
+¿Qué es un mouse?,Dispositivo que permite mover el puntero y hacer clic para interactuar con la computadora.
+¿Qué es un monitor?,Dispositivo de salida que muestra en pantalla la información de la computadora.
+¿Qué es un auricular?,Dispositivo que se coloca en los oídos para escuchar sonido de forma privada.
+auricular,Dispositivo que se coloca en los oídos para escuchar sonido de forma privada.
+¿Qué es un cable?,Elemento que transmite energía o datos entre dispositivos.
+¿Qué es un LED?,"Diodo que emite luz al pasar corriente, usado en pantallas e iluminación."
+¿Qué es un parlante?,Dispositivo de salida que emite sonido desde la computadora u otros equipos.
+¿Qué es un teléfono?,Dispositivo de comunicación que permite hacer y recibir llamadas de voz.
+¿Qué es una tablet?,Dispositivo portátil con pantalla táctil que combina funciones de una computadora y un teléfono.
+¿Qué es un iPad?,Tablet fabricada por Apple con sistema operativo iPadOS.
+¿Qué es un iPhone?,Teléfono inteligente fabricado por Apple con sistema operativo iOS.
+¿Qué es Android?,Sistema operativo para dispositivos móviles desarrollado por Google.
+¿Qué es un cargador?,Dispositivo que suministra energía eléctrica para recargar la batería de aparatos electrónicos.
+¿Qué son los sobrecargadores?,"Dispositivos o cargadores que entregan más potencia (watts) de la necesaria, lo cual puede dañar la batería si no es compatible."
